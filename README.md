@@ -26,3 +26,27 @@ It needs a GPU with Vulkan support.
 | Fullscreen | F11 | |
 
 This is an early build (v0.1.0). Source code is not public.
+
+
+## Credits
+### The land  
+The maps, the overmap and the place cards are made from real elevation data of the Scottish Highlands and islands, changed for the game:  
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.  
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+### Place names  
+Place names selected and adapted from GeoNames (geonames.org), licensed under the Creative Commons Attribution 4.0 International licence: creativecommons.org/licenses/by/4.0
+
+### Lettering  
+Teko: Copyright 2023 The Teko Project Authors (github.com/googlefonts/teko)  
+Cormorant Garamond: Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)  
+Both under the SIL Open Font License, Version 1.1.
+
+### Engine  
+Made with Godot Engine (godotengine.org), under the MIT licence.  
+Copyright (c) 2014-present Godot Engine contributors.  
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+  
+None of the organisations and people named here endorse this game.
+  
+The full licence texts are in `LICENCES.txt`, inside each download.
